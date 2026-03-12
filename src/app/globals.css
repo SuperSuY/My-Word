@@ -1,0 +1,34 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Orbitron:wght@400;500;600;700;800;900&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --space-900: #050510;
+  --space-800: #0a0a1a;
+  --neon-blue: #00d4ff;
+  --neon-purple: #7b2cbf;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--space-900);
+  color: white;
+  font-family: 'Inter', 'Noto Sans SC', sans-serif;
+  overflow-x: hidden;
+}
+
+::selection {
+  background: var(--neon-blue);
+  color: var(--space-900);
+}
